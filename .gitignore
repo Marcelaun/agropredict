@@ -1,0 +1,28 @@
+
+
+# --- GERAL & SEGURANÇA ---
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.vscode/
+
+# --- BACKEND (Python) ---
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.venv/
+
+# --- WEB (Node/React) ---
+web/node_modules/
+web/.next/
+web/build/
+web/dist/
+web/.env.local
+
+# --- MOBILE (Flutter) ---
+mobile/.dart_tool/
+mobile/.packages
+mobile/build/
+mobile/.pub-cache/
+mobile/pubspec.lock

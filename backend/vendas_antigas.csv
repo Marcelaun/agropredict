@@ -1,0 +1,16 @@
+data,produto,qtd,preco
+2023-05-01,Vacina Aftosa 50ml,150,14.00
+2023-05-05,Vacina Aftosa 50ml,200,14.00
+2023-05-20,Vacina Aftosa 50ml,80,14.50
+2023-06-10,Sal Mineral 30kg,15,45.00
+2023-06-25,Sal Mineral 30kg,20,45.00
+2023-07-15,Sal Mineral 30kg,18,45.00
+2023-08-02,Sal Mineral 30kg,22,46.00
+2023-11-01,Vacina Aftosa 50ml,300,15.00
+2023-11-10,Vacina Aftosa 50ml,450,15.00
+2023-11-25,Ivermectina 500ml,30,18.00
+2023-12-05,Ivermectina 500ml,50,18.00
+2023-12-20,Ivermectina 500ml,65,18.50
+2024-01-10,Ivermectina 500ml,40,18.50
+2024-01-15,Sal Mineral 30kg,25,48.00
+2024-02-01,Sal Mineral 30kg,20,48.00
